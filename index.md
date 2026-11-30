@@ -18,6 +18,10 @@ title: Home
         <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>
         <span>Email</span>
       </a>
+      <a class="contact-button" href="{{ '/assets/docs/manmit-singh-cv.pdf' | relative_url }}" aria-label="CV (PDF)">
+        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6z"></path><path d="M14 3v5h4M9 12h6M9 16h6"></path></svg>
+        <span>CV</span>
+      </a>
     </div>
   </div>
 </section>
